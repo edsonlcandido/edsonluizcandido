@@ -1,6 +1,6 @@
 # Edson Luiz Candido
 
-Vila Nambi, Jundiaí - SP
+Vila Leopoldina, São Paulo - SP
 
 011 981184099
 
