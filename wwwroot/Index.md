@@ -10,11 +10,18 @@ edson.luiz.candido@gmail.com
 
 Atuar na área de engenharia, exercendo a função de projetista utilizando minhas experiencias em softwares CAD 2D e 3D, aplicando minha experiencia na área industrial onde atuo desde 2002.
 
-Desenvolvedor fullstack com experiência nas seguintes linguagens C#, PHP, HTML, CSS, Javascript e Vue.JS. Criação de aplicativos web e aplicações windows desktop.
+Desenvolvedor fullstack com experiência nas seguintes linguagens C#, Blazor, Vue.JS, HTML, CSS e Javascript. Criação de aplicativos web e aplicações windows desktop.
 
 ## Experiência profissional
 
 ### Desenvolvedor freelancer
+**Telegram webhook**
+- Aplicação web desenvolvida com Vue.js e backend em Python.
+- Integração com Telegram utilizando a biblioteca Telethon.
+- Utilização do PocketBase para gerenciamento e persistência de dados.
+- Sistema de webhooks com filtros configuráveis para automação de mensagens.
+- [telegram-webhook](https://telegram-webhook.ehtudo.app/)
+
 **Sistema de reembolso**
 - Site usando html, css e VUE.
 - Integração com IA para OCR mais eficaz.
@@ -27,26 +34,12 @@ Desenvolvedor fullstack com experiência nas seguintes linguagens C#, PHP, HTML,
 - Compartilhamento e sincronização de grupos entre dispositivos.
 - [passaregua.ehtudo.app](https://passaregua.ehtudo.app/)
 
-**Sistema de gerenciamentos de rifa on-line**
-- Site usando html, css e VUE.
-- Integração com gateway de pagamento (CIABRA).
-- Backoffice mobile first, com fluxos otimizados para o gestor da rifa.
-- Geração de pix QRCode(copia e cola) para o dono da rifa receber todo valor.
-- [rifa.ehtudo.app](https://rifa.ehtudo.app/)
-
 **Frontend para planilha financeira do google**
 - Site usando html, css e javascript(typescript).
 - Integração com API Google Sheets.
 - PWA para compartilhamento de comprovantes e lançamentos automatizados.
 - Uso de IA para categorizar lançamentos automatizados.
 - [planilha.ehtudo.app](https://planilha.ehtudo.app/)
-
-**Site de casamento**
-- Desenvolvimento usando html, css e javascript.
-- Integração com sistema de pagamento.
-- Suporte a upload para fotos no dia do evento.
-- RSVP.
-- [www.edsonegardenia.com](https://www.edsonegardenia.com/)
 
 ### Howden South América ventiladores e compressores
 
@@ -171,6 +164,8 @@ Comunicação escrita através de e-mails ou aplicativos de conversação com es
 ## Cursos
 
 ### Alura
+
+Pipelines de IA em Cloud: Azure, AWS e GCP *(dez/2026)*
 
 Dart: lidando com erros, exceções e null safety *(nov/2025)*
 
