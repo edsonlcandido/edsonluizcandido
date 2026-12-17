@@ -20,7 +20,7 @@ Desenvolvedor fullstack com experiência nas seguintes linguagens C#, Blazor, Vu
 - Integração com Telegram utilizando a biblioteca Telethon.
 - Utilização do PocketBase para gerenciamento e persistência de dados.
 - Sistema de webhooks com filtros configuráveis para automação de mensagens.
-- [telegram-webhook](https://telegram-webhook.ehtudo.app/)
+- [telegram-webhook.ehtudo.app](https://telegram-webhook.ehtudo.app/)
 
 **Sistema de reembolso**
 - Site usando html, css e VUE.
